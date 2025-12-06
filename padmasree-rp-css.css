@@ -1,0 +1,313 @@
+
+
+.alogo{
+    width: 81px;
+}
+.nav.navbar-a.navbar.navbar-expand-lg {
+    position: sticky;
+    z-index: 2;
+}
+.navbar-a{
+    background-color: #313131;
+    color: white;
+    width: 100%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+.navbar-b{
+    margin-left: 24%;
+}
+.navbar-c{
+   display: flex;
+   justify-content: end;
+}
+.navbar-nav{
+    justify-content: space-between;
+    width: 100%;
+}
+.nav-g{
+    display: flex;
+}
+.image
+ {
+        background-image: url("card-1.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 100%;
+        .item
+        {
+        background-color:rgb(0 0 0 / 63%);
+        padding:10%;
+       } 
+        .container{
+            padding-right: 15px;
+            padding-left: 15px;
+            width: 100%;
+            margin-right: auto;
+            margin-left: auto;
+        }
+        .item-text{
+        color: white; 
+        } 
+        }
+        .repair{
+            display: flex;
+            justify-content: center;
+            font-size: 400%;
+            font-weight: 700;
+        }
+        .para{
+            text-align: center;
+            font-style: normal;
+            line-height: 1rem;
+            font-size: 400;
+            margin-left: 16%;
+            margin-right: 16%;
+        }
+.button-a{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 2%;
+    margin-top: 2%;
+}        
+.button-a{
+    display: flex;
+    justify-content: center;
+}
+.b-card{
+            display: flex;
+            justify-content: center;
+        }
+        .box{
+           display: flex;
+           align-items: flex-end;
+           
+        }
+        .box-2{
+            color: #012f5b;
+        }
+        .b-slids{
+            text-align: center;
+        }
+    
+        .round{
+            border-radius: 5%;
+        }
+       .photo{
+        background-image: url("back-2.jpeg");
+        background-size: cover;
+        background-position: center;
+        height: 100%;
+         .item-2{
+        background-color:rgb(0 0 0 / 63%);
+       } 
+        }
+        .five{
+            background-color: #f7f7f7;
+        }
+        .text{
+        font-size: 407%;
+        font-weight: 300;
+        display: flex;
+        justify-content: center;
+        }  
+        .photo-dio{ 
+            object-fit: cover;
+            
+        }
+        .tempo{
+            display: flex;
+        }
+         .photo-2{
+        background-image: url("background3.jpeg");
+        background-size: cover;
+        background-position: center;
+        height: 100%;
+         .item-2{
+        background-color:rgb(0 0 0 / 65%);
+       }
+    }
+    .e-center{
+        text-align: center;
+    }
+    .e-flex{
+        display: flex   ;
+    }
+   
+     .textes{
+        display: flex;
+     }
+     .seventh{
+        background-color: #3c3c3c;
+     }
+     .teext{
+        display: inline-block;
+     }
+   .b-padding{
+     padding:3%
+    }
+    .line{
+    display: inline-block;
+    width: 10%;
+    height: 4px;
+    background-color: #fde21c;
+    
+}
+.pic{
+  width: 350px;
+  height: 250px;
+  overflow: hidden;
+  
+}
+    .img{
+      width: 100%;
+  height: 100%;
+  object-fit: cover; 
+    }
+    .my-element:hover {
+  display: inline-block;
+  margin: 0 0.rem;
+
+  animation: pulse; 
+  animation-duration: 1s; 
+}
+.e-grid{
+    display: grid;
+}
+.navbar-toggler-icon {
+  display: block;
+  width: 30px;
+  height: 4px;
+  margin: 6px 0;
+  background-color: hsl(50, 100%, 47%); 
+}
+.text-f,.text-fa{
+    text-align: center;
+}
+.end{
+    display: none;
+}
+.seventh{
+    padding: 7%;
+}
+
+@media screen and (min-width:251px) and (max-width:605px)/*mobile*/
+{
+    .navbar-buttonsa {
+        display: none;
+    }
+    .repair{
+        font-size: 179%;
+         
+    }
+    .para{
+        margin-left: 0;
+        margin-right: 0;
+        padding-top: 4%;
+        padding-bottom: 4%;
+        line-height: 23px;
+    }
+    .item-text{
+        padding:5%;
+    }
+    .item{
+        padding: 0;
+    }
+    .button-a{
+        padding: 0%;
+    }
+    .textf{
+        padding: 0;
+
+    }
+    .textfa{
+        padding:0;
+    }
+    .bigpara{
+        padding-left: 2%;
+    }
+}
+@media screen and (min-width:768px) and (max-width:481px)/*tab*/
+{
+    .navbar-buttonsa {
+        display: none;
+        
+    }
+   .repair{
+        font-size: 179%;
+         
+    }
+    .bd{
+        flex: 0 0 auto;
+        width: 100%;
+        padding-right: 28%;
+        padding-left: 28%;
+        text-align: center;
+    }
+
+    
+}
+
+
+@media screen and (min-width:768px )and (max-width:991px) {
+    .navbar-buttonsa{
+        display: none;
+    }
+    .bigpara-a {
+        flex: 0 0 auto;
+        width: 50%;
+    }
+    .nav-g{
+    display: flex;
+    flex-direction: column;
+    
+}
+.bd{
+    flex: 0 0 auto;
+        width: 100%;
+        padding-right: 28%;
+        padding-left: 28%;
+        text-align: center;
+}
+}
+@media  screen and (max-width:767px) {
+    .nav-g{
+        display: flex;
+    flex-direction: column;
+
+    }
+}
+@media screen and (max-width:767px){
+    .dupli{
+        gap: 13px;
+        padding-left: 2%;
+        padding-right: 2%;
+
+    }
+    .advantage{
+        padding-right: 1%;
+        padding-left: 1%;
+    }
+    .fiv{
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+    .seventh{
+        padding: 2%;
+    
+}
+
+}
+@media screen and (max-width:578){
+    .dupli{
+        padding-right: 2%;
+        padding-left: 2%;
+    }
+}
+@media screen and (max-width:759px)and(min-width:278px){
+    .advantage{
+        padding: 2%;
+    }
+}
